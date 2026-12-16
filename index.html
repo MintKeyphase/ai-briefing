@@ -203,7 +203,7 @@
       background-color: #1E3A5F;
     }
 
-    .badge-sports {
+    .badge-feats {
       background-color: #1F5E3B;
     }
 
@@ -211,8 +211,26 @@
       background-color: #7C2D12;
     }
 
-    .badge-entertainment {
+    .badge-rumor {
       background-color: #5B2C6F;
+    }
+
+    .section-heading-group {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #1A1A1A;
+      line-height: 1.2;
     }
 
     .section-deck {
@@ -482,7 +500,7 @@
       </div>
       <div class="masthead-banner">
         <h1 class="masthead-title">The AI Briefing</h1>
-        <p class="masthead-subtitle">Frontier Models, Compute Economics, Global Markets &amp; Culture</p>
+        <p class="masthead-subtitle">Frontier Models, Engineering Records, Compute Economics &amp; Industry Signals</p>
       </div>
     </header>
 
@@ -491,30 +509,39 @@
     </section>
 
     <div class="upper-band">
-      <section class="upper-col-left" aria-label="General News">
+      <section class="upper-col-left" aria-label="General AI and Policy News">
         <div class="section-header">
-          <span class="section-badge badge-general">General News</span>
-          <span class="section-deck">World, Models &amp; Policy</span>
+          <div class="section-heading-group">
+            <span class="section-badge badge-general">Front Wire</span>
+            <h2 class="section-title">General AI &amp; Policy News</h2>
+          </div>
+          <span class="section-deck">Releases, Research &amp; Infrastructure</span>
         </div>
         <div class="stories-stack">
           <article class="story-card"><h3 class="story-title">Frontier Labs Standardize Verifier-Guided Inference Across Coding &amp; Research Pipelines</h3><p class="story-meta">Models &amp; Agents Desk · 09:15 HKT</p><div class="story-body"><p>Enterprise engineering teams are shifting inference budgets from single-pass completions toward multi-step verifier loops that execute tests, inspect diffs, and prune failed branches before emitting final patches.</p><p>Benchmarks published this week indicate that compact reasoning models paired with deterministic sandbox checks match or beat monolithic frontier checkpoints at &lt;40% of total token cost.</p></div></article><article class="story-card"><h3 class="story-title">Asia-Pacific Grid Operators Fast-Track 400kV Substations for Modular AI Campuses</h3><p class="story-meta">Energy &amp; Policy · 08:30 HKT</p><div class="story-body"><p>Regional utilities across Johor, Tokyo, and Singapore updated interconnection queues to prioritize liquid-cooled AI facilities paired with behind-the-meter battery storage.</p><p>Permitting reforms cut median substation lead times from 42 months to 26 months for sites committing to flexible demand-response curtailment during evening peak loads.</p></div></article>
         </div>
       </section>
 
-      <section class="upper-col-right" aria-label="Sports">
+      <section class="upper-col-right" aria-label="Emergent Feats and Engineering Records">
         <div class="section-header">
-          <span class="section-badge badge-sports">Sports</span>
-          <span class="section-deck">Athletics, Robotics &amp; Esports</span>
+          <div class="section-heading-group">
+            <span class="section-badge badge-feats">The Track &amp; Bench</span>
+            <h2 class="section-title">Emergent Feats &amp; Engineering Records</h2>
+          </div>
+          <span class="section-deck">Reproducible Speed &amp; Agentic Milestones</span>
         </div>
         <div class="stories-stack">
-          <article class="story-card"><h3 class="story-title">Computer-Vision Ball-Tracking Expands to Full-Season Asian Champions League Refereeing</h3><p class="story-meta">Sports Technology · 07:45 HKT</p><div class="story-body"><p>Match officials deployed sub-centimeter multi-camera optical tracking across knockout fixtures this week, trimming average offside review delays below 18 seconds.</p><p>Clubs are simultaneously feeding skeletal pose telemetry into injury-prevention models that flag hamstring asymmetry three to five matchdays before acute strain.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>League System</th><th>Camera Array</th><th>Avg. Decision Latency</th></tr></thead><tbody><tr><td>ACL Semi-Automated Offside</td><td>12-Cam 240fps Optical</td><td>17.4s</td></tr><tr><td>NBA CourtOptix Tracking</td><td>10-Cam 60fps Skeletal</td><td>0.8s (Live Feed)</td></tr><tr><td>ATP Electronic Line Call</td><td>18-Cam Baseline Mesh</td><td>0.3s</td></tr></tbody></table></div></article><article class="story-card"><h3 class="story-title">Sim-to-Real Humanoid Sprint Trials Break 10-Meter Autonomy Record in Shenzhen</h3><p class="story-meta">Robotics &amp; Athletics · 06:50 HKT</p><div class="story-body"><p>University and commercial quadruped/biped teams tested reinforcement-learned stride controllers on wet synthetic track surfaces without motion-capture tethers.</p><p>Onboard vision-proprioception fusion reduced recovery time after lateral perturbation by 34% compared with last winter&#x27;s trials.</p></div></article>
+          <article class="story-card"><h3 class="story-title">Fused 2-Bit Lut-GEMM Kernel Pushes 70B Inference Past 140 tok/s on Single-Socket Unified Memory</h3><p class="story-meta">Inference Systems &amp; Quantization · Reproducible Benchmark · 07:45 HKT</p><div class="story-body"><p>Independent systems engineers published an open Metal/CUDA lookup-table matrix-multiplication kernel that sustains 142 tok/s single-stream decode on a 70B-parameter dense checkpoint quantized to 2.25 bits per weight inside a 48GB unified memory envelope.</p><p>Reproducible harness logs confirm perplexity degradation stayed under 0.35 PPL on WikiText-2 by keeping attention projections and router gates in FP16 while packing MLP blocks into vectorized 4-bit-aligned superblocks.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Model / Quant Profile</th><th>Memory Footprint</th><th>Sustained Decode (tok/s)</th></tr></thead><tbody><tr><td>70B Dense · IQ2_XS-LUT</td><td>23.8 GB</td><td>142.4 tok/s</td></tr><tr><td>32B MoE (4B Active) · Q4_K_M</td><td>19.4 GB</td><td>218.0 tok/s</td></tr><tr><td>405B · Dynamic 1.78-Bit Dual-Node</td><td>94.6 GB</td><td>31.2 tok/s</td></tr></tbody></table></div></article><article class="story-card"><h3 class="story-title">Autonomous Verifier Loop Discovers Zero-Allocation Parser Fix Outside Prompted Scope</h3><p class="story-meta">Agentic Systems · Reproducible Trace · 06:50 HKT</p><div class="story-body"><p>A multi-turn coding agent tasked solely with fixing a concurrency deadlock in a Rust telemetry daemon independently profiled heap churn via perf traces and eliminated a hot-path String clone, cutting p99 tail latency by 61%.</p><p>Replay logs confirm the optimization emerged without explicit latency instructions after the agent noticed allocation spikes in its own benchmark verification step.</p></div></article>
         </div>
       </section>
     </div>
 
-    <section class="full-band" aria-label="Finance and Hardware Benchmarks">
+    <section class="full-band" aria-label="Finance and Hardware Markets">
       <div class="section-header">
-        <span class="section-badge badge-finance">Finance</span>
+        <div class="section-heading-group">
+          <span class="section-badge badge-finance">The Ledger</span>
+          <h2 class="section-title">Finance &amp; Hardware Markets</h2>
+        </div>
         <span class="section-deck">Capital Markets, Silicon Supply &amp; Compute Ledger</span>
       </div>
       <div class="stories-grid">
@@ -538,13 +565,16 @@
       </div>
     </section>
 
-    <section class="full-band last-band" aria-label="Entertainment">
+    <section class="full-band last-band" aria-label="The Rumor Mill and Vagueposting Dossier">
       <div class="section-header">
-        <span class="section-badge badge-entertainment">Entertainment</span>
-        <span class="section-deck">Media, Gaming &amp; Generative Culture</span>
+        <div class="section-heading-group">
+          <span class="section-badge badge-rumor">Unverified Dispatches</span>
+          <h2 class="section-title">The Rumor Mill &amp; Vagueposting Dossier</h2>
+        </div>
+        <span class="section-deck">Insider Claims, Model Leaks &amp; Forum Signals</span>
       </div>
       <div class="stories-grid">
-        <article class="story-card"><h3 class="story-title">Animation Studios Adopt Neural In-Betweening While Locking Artist Provenance Contracts</h3><p class="story-meta">Film &amp; Animation · 11:00 HKT</p><div class="story-body"><p>Major Tokyo and Los Angeles post-production houses unveiled updated guild-compliant toolchains that restrict generative frame interpolation strictly to studio-owned keyframe libraries.</p><p>Production leads report 22% faster clean-up turnaround on episodic series without altering hand-drawn directorial styling.</p></div></article><article class="story-card"><h3 class="story-title">Real-Time NPC Acoustic &amp; Dialogue Engines Debut in Holiday Open-World Expansions</h3><p class="story-meta">Interactive Gaming · 10:25 HKT</p><div class="story-body"><p>Publishers shipped quantized 3B-parameter voice-and-intent models running entirely inside console NPU budgets, eliminating cloud latency spikes for dynamic companion banter.</p><p>Early player telemetry shows higher replay engagement when quest hint synthesis adapts to actual inventory state.</p></div></article>
+        <article class="story-card"><h3 class="story-title">Cryptic Researcher Vagueposts Hint at Test-Time Tree Search Checkpoint Clearing Internal Math Evals</h3><p class="story-meta">Unverified Social Signal · AI Forum Watch · 11:00 HKT</p><div class="story-body"><p>Multiple frontier-lab researchers posted identical hourglass and branch emojis alongside allusions to &#x27;a step-change in verifier depth at fixed token budgets,&#x27; fueling speculation of an unannounced reasoning checkpoint entering red-team evaluation.</p><p>No model card, API endpoint, or independent eval trace has surfaced, and lab spokespeople declined to comment on whether the posts refer to an upcoming release or an internal ablation.</p></div></article><article class="story-card"><h3 class="story-title">Unconfirmed Arena Blind-Test String Triggers Speculation Over Compact Sparse-Attention Weights</h3><p class="story-meta">Anonymous Leak · Arena Telemetry · 10:25 HKT</p><div class="story-body"><p>Forum monitors flagged an unidentified anonymous endpoint in blind coding evaluations demonstrating unusually low first-token latency alongside 200k-context recall.</p><p>Commenters split on whether the endpoint belongs to a stealth quantization startup or an unannounced open-weights MoE preview slated for late-quarter drop.</p></div></article>
       </div>
     </section>
 
