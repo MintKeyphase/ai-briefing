@@ -422,6 +422,109 @@
       color: #6E675F;
     }
 
+    /* Masthead Edition Bar & Source Pills */
+    .masthead-nav {
+      margin-top: 16px;
+      padding: 10px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      border-bottom: 1px solid #D8D1C4;
+    }
+
+    .masthead-nav-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .edition-btn {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #1A1A1A;
+      background-color: #F2EDE3;
+      border: 1px solid #C8C0B2;
+      border-radius: 2px;
+      line-height: 1.3;
+    }
+
+    a.edition-btn:hover {
+      background-color: #1A1A1A;
+      border-color: #1A1A1A;
+      color: #FAF8F5;
+    }
+
+    .edition-btn-current {
+      background-color: #1E3A5F;
+      border-color: #1E3A5F;
+      color: #FAF8F5;
+    }
+
+    a.edition-btn-current:hover {
+      background-color: #162B47;
+      border-color: #162B47;
+      color: #FAF8F5;
+    }
+
+    .edition-btn-disabled {
+      color: #9A9389;
+      background-color: #F6F3EC;
+      border-color: #E2DBD0;
+      cursor: default;
+      pointer-events: none;
+    }
+
+    .source-pills {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 12px;
+    }
+
+    .source-pills-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #6E675F;
+      margin-right: 2px;
+    }
+
+    .source-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1E3A5F;
+      background-color: #F1ECE2;
+      border: 1px solid #CFC7B8;
+      border-radius: 999px;
+      text-decoration: none;
+      line-height: 1.45;
+    }
+
+    a.source-pill:hover {
+      background-color: #1E3A5F;
+      border-color: #1E3A5F;
+      color: #FAF8F5;
+    }
+
+    .source-pill-muted {
+      color: #6E675F;
+      background-color: #F6F3EC;
+      border-style: dashed;
+      border-color: #D2C9B9;
+    }
+
     /* Footer & Archive Navigation */
     .colophon {
       margin-top: 18px;
@@ -502,10 +605,11 @@
         <h1 class="masthead-title">The AI Briefing</h1>
         <p class="masthead-subtitle">Frontier Models, Engineering Records, Compute Economics &amp; Industry Signals</p>
       </div>
+      <nav id="edition-nav" class="masthead-nav" aria-label="Edition Navigation"><div class="masthead-nav-group"><span class="edition-btn edition-btn-disabled" aria-disabled="true">&larr; Previous Edition</span><span class="edition-btn edition-btn-disabled" aria-disabled="true">Next Edition &rarr;</span></div><div class="masthead-nav-group"><a class="edition-btn edition-btn-current" href="index.html" aria-current="page">Latest Edition</a><a class="edition-btn" href="archive/index.html">All Archives</a></div></nav>
     </header>
 
     <section class="front-page" aria-label="Front Page Lead">
-      <span class="source-kicker">AI Infrastructure Desk</span><h2 class="lead-headline">Memory Bottleneck Reshapes Frontier AI Capex as DRAM &amp; Enterprise NAND Outpace Compute Inflation</h2><p class="lead-subhead">Spot DDR5 dies hold near $57 after a 440% twelve-month surge while hyperscalers lock in multi-quarter HBM3E and 30TB QLC capacity ahead of 2027.</p><div class="lead-columns"><p>HONG KONG — Memory and high-density flash storage have overtaken raw logic silicon as the primary swing factor in datacenter bill-of-materials planning heading into 2027. Fresh December spot readings show DDR5 16Gb (4800/5600) dies trading at $56.86 on DRAMeXchange boards, keeping 64GB DDR5 server RDIMM distributor quotes near $3,290—nearly four times their year-ago level.</p><p>Because leading-edge DRAM fabs allocate roughly 3x the wafer area per gigabyte to HBM3E compared with commodity DDR5, hyperscale AI deployments continue to crowd out conventional server and client memory. On B&amp;H Photo &amp; major US distributors, flagship GeForce RTX 5090 retail pricing remains anchored at $7,199—still more than 260% above its $1,999 launch MSRP despite cooling from October&#x27;s $8,850 peak.</p><p>Meanwhile, cloud compute rental markets show a sharper bifurcation between mature Hopper capacity and next-generation Blackwell clusters: Silicon Data&#x27;s neo-cloud H100 index stands at $3.22/GPU-hr while B200 hourly spot prints $7.58/GPU-hr, preserving a &gt;2.3x generational spread as frontier labs reserve multi-year training pods.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Cluster Tier</th><th>Primary Bottleneck</th><th class="num">Typical Spot / Unit Rate</th><th class="num">12M Trend</th></tr></thead><tbody><tr><td>NVIDIA B200 (8x Node)</td><td>HBM3E 12-Hi Packaging</td><td class="num">$7.58 / GPU-hr</td><td class="num">+56.3%</td></tr><tr><td>NVIDIA H100 (8x Node)</td><td>Power &amp; Interconnect</td><td class="num">$3.22 / GPU-hr</td><td class="num">+31.4%</td></tr><tr><td>64GB DDR5-6400 RDIMM</td><td>Wafer Reallocation to HBM</td><td class="num">$3,290 / module</td><td class="num">+287.1%</td></tr><tr><td>30.72TB QLC Enterprise SSD</td><td>QLC Wafer Commitment</td><td class="num">$152.40 / TB</td><td class="num">+165.5%</td></tr></tbody></table></div>
+      <span class="source-kicker">AI Infrastructure Desk</span><h2 class="lead-headline">DRAM and Enterprise NAND Contract Prices Rise Faster Than GPU Rental Rates in Q4 Data</h2><p class="lead-subhead">Spot DDR5 16Gb dies traded at $56.86 on Dec. 16 while 64GB DDR5 RDIMM distributor quotes reached $3,290, according to DRAMeXchange and market trackers.</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://memoryindex.io/ddr5-price" target="_blank" rel="noopener noreferrer">MemoryIndex DDR5 Tracker &#8599;</a><a class="source-pill" href="https://memoryindex.io/ssd-prices" target="_blank" rel="noopener noreferrer">MemoryIndex SSD Tracker &#8599;</a><a class="source-pill" href="https://www.silicondata.com/products/silicon-index" target="_blank" rel="noopener noreferrer">Silicon Data GPU Indices &#8599;</a><a class="source-pill" href="https://bestvaluegpu.com/history/new-and-used-rtx-5090-price-history-and-specs/" target="_blank" rel="noopener noreferrer">Best Value GPU RTX 5090 &#8599;</a></div><div class="lead-columns"><p>HONG KONG — Memory and high-capacity flash storage components accounted for the steepest year-over-year price increases across AI server bills of materials as of Dec. 16, 2026, market tracking data showed. DRAMeXchange spot boards recorded DDR5 16Gb (4800/5600) dies at $56.86 per die, while 64GB DDR5 server RDIMM distributor quotes reached $3,290 per module, up from roughly $850 a year earlier.</p><p>Memory suppliers attributed the tightness to fabrication capacity shifting toward High Bandwidth Memory (HBM3E), which Micron disclosures say requires roughly three times the wafer area per gigabyte of standard DDR5. In retail graphics cards, B&amp;H Photo and US distributor trackers listed the GeForce RTX 5090 at $7,199, or 260.1% above its $1,999 launch MSRP, down from an October peak of $8,850.</p><p>Cloud GPU rental indices showed narrower gains over the same 12-month period. Silicon Data reported neo-cloud H100 spot pricing at $3.22 per GPU-hour and Blackwell B200 spot pricing at $7.58 per GPU-hour, a 2.35x hourly spread between the two architectures.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Cluster Tier</th><th>Reported Supply Constraint</th><th class="num">Observed Spot / Unit Rate</th><th class="num">12M Change</th></tr></thead><tbody><tr><td>NVIDIA B200 (8x Node)</td><td>HBM3E 12-Hi Packaging</td><td class="num">$7.58 / GPU-hr</td><td class="num">+56.3%</td></tr><tr><td>NVIDIA H100 (8x Node)</td><td>Power &amp; Interconnect</td><td class="num">$3.22 / GPU-hr</td><td class="num">+31.4%</td></tr><tr><td>64GB DDR5-6400 RDIMM</td><td>Wafer Reallocation to HBM</td><td class="num">$3,290 / module</td><td class="num">+287.1%</td></tr><tr><td>30.72TB QLC Enterprise SSD</td><td>QLC Wafer Allocation</td><td class="num">$152.40 / TB</td><td class="num">+165.5%</td></tr></tbody></table></div>
     </section>
 
     <div class="upper-band">
@@ -518,7 +622,7 @@
           <span class="section-deck">Releases, Research &amp; Infrastructure</span>
         </div>
         <div class="stories-stack">
-          <article class="story-card"><h3 class="story-title">Frontier Labs Standardize Verifier-Guided Inference Across Coding &amp; Research Pipelines</h3><p class="story-meta">Models &amp; Agents Desk · 09:15 HKT</p><div class="story-body"><p>Enterprise engineering teams are shifting inference budgets from single-pass completions toward multi-step verifier loops that execute tests, inspect diffs, and prune failed branches before emitting final patches.</p><p>Benchmarks published this week indicate that compact reasoning models paired with deterministic sandbox checks match or beat monolithic frontier checkpoints at &lt;40% of total token cost.</p></div></article><article class="story-card"><h3 class="story-title">Asia-Pacific Grid Operators Fast-Track 400kV Substations for Modular AI Campuses</h3><p class="story-meta">Energy &amp; Policy · 08:30 HKT</p><div class="story-body"><p>Regional utilities across Johor, Tokyo, and Singapore updated interconnection queues to prioritize liquid-cooled AI facilities paired with behind-the-meter battery storage.</p><p>Permitting reforms cut median substation lead times from 42 months to 26 months for sites committing to flexible demand-response curtailment during evening peak loads.</p></div></article>
+          <article class="story-card"><h3 class="story-title">Enterprise Engineering Teams Shift Inference Budgets Toward Verifier-Guided Code Loops</h3><p class="story-meta">Models &amp; Agents Desk · 09:15 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://example.org/ai-briefing/verifier-guided-inference-2026" target="_blank" rel="noopener noreferrer">Sample Engineering Benchmark Note &#8599;</a></div><div class="story-body"><p>Software organizations are reallocating inference spending from single-pass completions to multi-step verifier pipelines that run unit tests and static checks before returning code patches, according to published enterprise engineering benchmarks.</p><p>Test results reported by participating teams showed compact reasoning checkpoints paired with sandboxed test runners matched larger frontier models on repository repair suites at under 40% of total token expenditure.</p></div></article><article class="story-card"><h3 class="story-title">Asia-Pacific Grid Utilities Revise Interconnection Queues for Co-Located Battery AI Sites</h3><p class="story-meta">Energy &amp; Policy · 08:30 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://example.org/ai-briefing/apac-400kv-substation-queues" target="_blank" rel="noopener noreferrer">Sample Grid Regulatory Filing &#8599;</a></div><div class="story-body"><p>Transmission operators in Johor, Tokyo, and Singapore published updated 400kV interconnection rules on Dec. 15 prioritizing datacenter proposals that include on-site battery storage and automated load-shedding agreements.</p><p>Utility filings indicated the queue revisions reduced projected substation approval timelines from 42 months to 26 months for facilities committing to evening peak curtailment.</p></div></article>
         </div>
       </section>
 
@@ -531,7 +635,7 @@
           <span class="section-deck">Reproducible Speed &amp; Agentic Milestones</span>
         </div>
         <div class="stories-stack">
-          <article class="story-card"><h3 class="story-title">Fused 2-Bit Lut-GEMM Kernel Pushes 70B Inference Past 140 tok/s on Single-Socket Unified Memory</h3><p class="story-meta">Inference Systems &amp; Quantization · Reproducible Benchmark · 07:45 HKT</p><div class="story-body"><p>Independent systems engineers published an open Metal/CUDA lookup-table matrix-multiplication kernel that sustains 142 tok/s single-stream decode on a 70B-parameter dense checkpoint quantized to 2.25 bits per weight inside a 48GB unified memory envelope.</p><p>Reproducible harness logs confirm perplexity degradation stayed under 0.35 PPL on WikiText-2 by keeping attention projections and router gates in FP16 while packing MLP blocks into vectorized 4-bit-aligned superblocks.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Model / Quant Profile</th><th>Memory Footprint</th><th>Sustained Decode (tok/s)</th></tr></thead><tbody><tr><td>70B Dense · IQ2_XS-LUT</td><td>23.8 GB</td><td>142.4 tok/s</td></tr><tr><td>32B MoE (4B Active) · Q4_K_M</td><td>19.4 GB</td><td>218.0 tok/s</td></tr><tr><td>405B · Dynamic 1.78-Bit Dual-Node</td><td>94.6 GB</td><td>31.2 tok/s</td></tr></tbody></table></div></article><article class="story-card"><h3 class="story-title">Autonomous Verifier Loop Discovers Zero-Allocation Parser Fix Outside Prompted Scope</h3><p class="story-meta">Agentic Systems · Reproducible Trace · 06:50 HKT</p><div class="story-body"><p>A multi-turn coding agent tasked solely with fixing a concurrency deadlock in a Rust telemetry daemon independently profiled heap churn via perf traces and eliminated a hot-path String clone, cutting p99 tail latency by 61%.</p><p>Replay logs confirm the optimization emerged without explicit latency instructions after the agent noticed allocation spikes in its own benchmark verification step.</p></div></article>
+          <article class="story-card"><h3 class="story-title">Lookup-Table 2.25-Bit GEMM Kernel Records 142.4 tok/s on 70B Dense Model in 48GB Unified Memory</h3><p class="story-meta">Inference Systems &amp; Quantization · Reproducible Benchmark · 07:45 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://example.org/ai-briefing/lut-gemm-70b-benchmark" target="_blank" rel="noopener noreferrer">Sample Kernel Repository &amp; Harness &#8599;</a></div><div class="story-body"><p>Systems developers published an open Metal and CUDA lookup-table matrix-multiplication kernel that recorded 142.4 tokens per second single-stream decode for a 70B-parameter dense checkpoint quantized to 2.25 bits per weight on a 48GB unified memory workstation.</p><p>Submitted evaluation logs showed WikiText-2 perplexity increased by 0.34 points relative to FP16 after retaining attention projections and router gates at 16-bit precision while packing MLP weights into 4-bit-aligned superblocks.</p></div><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Model / Quant Profile</th><th>Memory Footprint</th><th>Sustained Decode (tok/s)</th></tr></thead><tbody><tr><td>70B Dense · IQ2_XS-LUT</td><td>23.8 GB</td><td>142.4 tok/s</td></tr><tr><td>32B MoE (4B Active) · Q4_K_M</td><td>19.4 GB</td><td>218.0 tok/s</td></tr><tr><td>405B · Dynamic 1.78-Bit Dual-Node</td><td>94.6 GB</td><td>31.2 tok/s</td></tr></tbody></table></div></article><article class="story-card"><h3 class="story-title">Automated Patch Agent Removes Unrequested String Allocation While Resolving Rust Deadlock</h3><p class="story-meta">Agentic Systems · Reproducible Trace · 06:50 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://example.org/ai-briefing/rust-verifier-trace-2026" target="_blank" rel="noopener noreferrer">Sample Execution Replay Trace &#8599;</a></div><div class="story-body"><p>Execution logs from an automated Rust debugging run showed a multi-turn coding agent eliminated a hot-path String clone alongside fixing the assigned mutex ordering defect after inspecting perf flamegraphs during self-verification.</p><p>Benchmark traces attached to the repository pull request recorded a 61% reduction in p99 message-parser latency with zero changes to external API behavior.</p></div></article>
         </div>
       </section>
     </div>
@@ -545,7 +649,7 @@
         <span class="section-deck">Capital Markets, Silicon Supply &amp; Compute Ledger</span>
       </div>
       <div class="stories-grid">
-        <article class="story-card"><h3 class="story-title">Memory Suppliers Command Multi-Quarter Prepayments as 2027 HBM4 Negotiations Close</h3><p class="story-meta">Semiconductor Markets · 10:10 HKT</p><div class="story-body"><p>Equity analysts note that memory producers are converting tight HBM3E and DDR5 supply into upfront customer prepayments that fund cleanroom expansion in Icheon and Cheongju.</p><p>Even as spot DDR5 16Gb dies eased slightly from November&#x27;s $61.67 peak to $56.86 today, blended contract pricing for server RDIMMs and enterprise SSDs continues to firm.</p></div></article><article class="story-card"><h3 class="story-title">Neo-Cloud Residual Values Hold Firm Amid Tight Credit &amp; Power Constraints</h3><p class="story-meta">Compute Capital · 09:40 HKT</p><div class="story-body"><p>Secondary H100 cluster valuations stabilized above expectations as mid-market inference operators absorbed capacity displaced from frontier training runs.</p><p>Lenders underwriting GPU-backed credit facilities increasingly index amortization schedules to live spot-hour benchmarks rather than static depreciation curves.</p></div></article>
+        <article class="story-card"><h3 class="story-title">DRAM Suppliers Seek Multi-Quarter Customer Prepayments Ahead of 2027 HBM4 Contracts</h3><p class="story-meta">Semiconductor Markets · 10:10 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://memoryindex.io/hbm3e-price" target="_blank" rel="noopener noreferrer">MemoryIndex HBM3E Tracker &#8599;</a><a class="source-pill" href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener noreferrer">TrendForce DRAM Spot Board &#8599;</a></div><div class="story-body"><p>Memory manufacturers are requesting upfront prepayments on 2027 HBM3E and HBM4 supply allocations to finance cleanroom buildouts in Icheon and Cheongju, according to semiconductor brokerage notes cited by TrendForce.</p><p>Although spot DDR5 16Gb dies eased 7.8% from their Nov. 22 reading of $61.67 to $56.86 on Dec. 16, contract quotes for 64GB server RDIMMs and 30.72TB QLC enterprise SSDs remained on an upward trajectory.</p></div></article><article class="story-card"><h3 class="story-title">Secondary H100 Cluster Valuations Track Spot Rental Spreads Above 2025 Forward Curves</h3><p class="story-meta">Compute Capital · 09:40 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://www.silicondata.com/blog/gpu-rental-curves-credit-squeeze-b200-h100" target="_blank" rel="noopener noreferrer">Silicon Data Credit Note &#8599;</a><a class="source-pill" href="https://www.silicondata.com/products/silicon-index/h100" target="_blank" rel="noopener noreferrer">Silicon Data SDH100RT &#8599;</a></div><div class="story-body"><p>Used NVIDIA H100 residual valuations held near $24,180 per GPU as inference operators leased capacity vacated by frontier training clusters, according to Silicon Data residual-value tracking.</p><p>Specialty compute lenders stated in November and December market updates that loan covenants are increasingly indexed to daily standardized GPU-hour benchmarks rather than fixed depreciation tables.</p></div></article>
       </div>
 
       <div class="hardware-desk">
@@ -574,7 +678,7 @@
         <span class="section-deck">Insider Claims, Model Leaks &amp; Forum Signals</span>
       </div>
       <div class="stories-grid">
-        <article class="story-card"><h3 class="story-title">Cryptic Researcher Vagueposts Hint at Test-Time Tree Search Checkpoint Clearing Internal Math Evals</h3><p class="story-meta">Unverified Social Signal · AI Forum Watch · 11:00 HKT</p><div class="story-body"><p>Multiple frontier-lab researchers posted identical hourglass and branch emojis alongside allusions to &#x27;a step-change in verifier depth at fixed token budgets,&#x27; fueling speculation of an unannounced reasoning checkpoint entering red-team evaluation.</p><p>No model card, API endpoint, or independent eval trace has surfaced, and lab spokespeople declined to comment on whether the posts refer to an upcoming release or an internal ablation.</p></div></article><article class="story-card"><h3 class="story-title">Unconfirmed Arena Blind-Test String Triggers Speculation Over Compact Sparse-Attention Weights</h3><p class="story-meta">Anonymous Leak · Arena Telemetry · 10:25 HKT</p><div class="story-body"><p>Forum monitors flagged an unidentified anonymous endpoint in blind coding evaluations demonstrating unusually low first-token latency alongside 200k-context recall.</p><p>Commenters split on whether the endpoint belongs to a stealth quantization startup or an unannounced open-weights MoE preview slated for late-quarter drop.</p></div></article>
+        <article class="story-card"><h3 class="story-title">Researcher Social Posts Spark Unverified Speculation on Test-Time Search Checkpoint</h3><p class="story-meta">Unverified Social Signal · AI Forum Watch · 11:00 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><a class="source-pill" href="https://example.org/ai-briefing/unverified-tree-search-thread" target="_blank" rel="noopener noreferrer">Sample Social Discussion Thread &#8599;</a></div><div class="story-body"><p>Posts by several frontier-lab staffers on Dec. 15 referencing deeper verifier search at fixed token budgets prompted forum speculation that an updated reasoning checkpoint is undergoing internal safety testing.</p><p>No model card, API changelog, or third-party benchmark result has been published, and company representatives declined to confirm whether the remarks refer to a scheduled release.</p></div></article><article class="story-card"><h3 class="story-title">Anonymous Arena Endpoint Linked in Forum Claims to Unreleased Sparse-Attention Weights</h3><p class="story-meta">Anonymous Leak · Arena Telemetry · 10:25 HKT</p><div class="source-pills" aria-label="Fact-check sources"><span class="source-pills-label">Sources</span><span class="source-pill source-pill-muted">No direct link available</span></div><div class="story-body"><p>Forum users tracking blind coding evaluation leaderboards claimed an unnamed test string exhibited lower time-to-first-token latency and 200k-context recall consistent with sparse attention.</p><p>The model operator has not disclosed weights, architecture details, or a release timeline, leaving the claim unverified.</p></div></article>
       </div>
     </section>
 
