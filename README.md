@@ -8,7 +8,7 @@ Automated daily broadsheet summarizing substantiated AI releases, benchmarks, in
 ## Sections
 
 - **Front Page & General News:** Major open-weight model drops, frontier API releases, architectural updates, and benchmark evaluations.
-- **Flagship Open-Weight Watch:** Release status tracker for major open-weight model families (Qwen, DeepSeek, Z.ai / GLM, NVIDIA, Meta, Mistral).
+- **Flagship Open-Weight Watch:** Release status tracker for major open-weight model families (Qwen, DeepSeek, Z.ai / GLM, NVIDIA, Meta, Mistral, Kimi).
 - **Emergent Feats & Engineering Records:** Reproducible inference throughput records, extreme quantization/offloading setups, and emergent agentic behavior.
 - **Finance & Hardware Markets:** 30-day and 1-year indexed price tracking for Western GPUs, Chinese AI accelerators, DRAM/HBM/NAND spot trends, API rate card shifts, and data center/ITAD distress.
 - **The Rumor Mill & Vagueposting Dossier:** Uncorroborated leaks, anonymous insider claims, and social media speculation (strictly separated from verified reporting).
